@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+
+
+@theme {
+  --color-primary: #576A8F;
+  --color-secondary: #B7BDF7;
+  --color-accent: #FFF8DE;
+  --color-background: #FF7444;
+
+  --font-Oswald: "Oswald", sans-serif;
+  --font-Lato: "Lato", sans-serif;
+  --font-Zalando: "Zalando Sans Expanded", sans-serif;
+}
+
+.cursor-blink {
+  display: inline-block;
+  width: 4px;
+  height: 1em;
+  background-color: white;
+  margin-left: 4px;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from, to { opacity: 1; }
+  50% { opacity: 0; }
+}
